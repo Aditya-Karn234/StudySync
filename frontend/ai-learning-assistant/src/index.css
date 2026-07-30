@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Roboto Mono", monospace;
+  --font-body: "Montserrat", sans-serif;
+  --font-sans: "Urbanist", sans-serif;
+  --breakpoint-3xl: 1920px;
+  --color-primary: #FF9324;
+  --color-brand-cyan: #29B6F6;
+  --color-brand-teal: #00BCD4;
+  --color-brand-gold: #F59E0B;
+  --color-brand-navy: #0A1628;
+  --color-brand-dark-blue: #0D1F3C;
+  --color-brand-mid-blue: #1A3560;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: #04080F;
+  }
+}
+
+/* Hide browser-native password toggle (Chrome/Edge) */
+input::-ms-reveal,
+input::-ms-clear,
+input::-webkit-credentials-auto-fill-button,
+input[type="password"]::-webkit-textfield-decoration-container {
+  display: none !important;
+}

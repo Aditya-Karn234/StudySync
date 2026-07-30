@@ -1,0 +1,35 @@
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Dependencies
+node_modules/
+
+# Uploads (migrated to Cloudinary — local copies not needed)
+backend/uploads/
+
+# Downloaded embedding model cache (re-downloads automatically on server start)
+backend/models/Xenova/
+
+# Build output
+frontend/ai-learning-assistant/dist/
+frontend/ai-learning-assistant/.vite/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude Code dev files
+.claude/
+CLAUDE.md
+screenshot.mjs
+temporary screenshots/
+
+# Editor
+.vscode/
+*.swp
